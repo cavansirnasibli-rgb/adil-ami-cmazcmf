@@ -1,0 +1,25 @@
+{
+  "mesajlar": [],
+  "gulSayi": 88,
+  "samSayi": 102,
+  "salatSayi": 67,
+  "pinnedMessageId": null,
+  "kelamlar": [
+    {
+      "id": 1796581103746,
+      "ad": "Cavanşir Nəsibli",
+      "metn": "Lopuşun doydu"
+    },
+    {
+      "id": 1796581091837,
+      "ad": "Cavanşir Nəsibli",
+      "metn": "At lopedə"
+    },
+    {
+      "id": 1796581065385,
+      "ad": "Cavanşir Nəsibli",
+      "metn": "Proqramı pozma"
+    }
+  ],
+  "theme": "newyear"
+}
